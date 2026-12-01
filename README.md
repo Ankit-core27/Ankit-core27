@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ankit 👋
 
-<!--
-**Ankit-core27/Ankit-core27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student · learning **AI security** in public.
 
-Here are some ideas to get you started:
+### 🔭 Currently
+- Python, Linux & web security fundamentals
+- Documenting everything in [security-journey](https://github.com/Ankit-core27/security-journey)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏆 Highlights
+- Top 10 — Shakti Hackathon 2026
+
+### 📫 Connect
+[LinkedIn](https://linkedin.com/in/ankit-shil-b287a2404)
